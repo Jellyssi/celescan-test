@@ -1,0 +1,256 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Celescan - Manga Genres</title>
+    <style>
+        /* Base page resetting styles */
+        body {
+            margin: 0;
+            padding: 0;
+            background-color: #0b020f; /* Dark theme matching layout */
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            color: #ffffff;
+        }
+
+        /* Pure Black Banner Header */
+        .banner-container {
+            background-color: #000000; /* Replaced purple gradient with pure black */
+            height: 120px;
+            border-bottom: 1px solid #230d33; /* Clean subtle border line below header */
+            display: flex;
+            align-items: center;          
+            justify-content: flex-start; 
+            gap: 60px;                   
+            padding-left: 40px;        
+            padding-right: 40px; 
+            box-sizing: border-box;
+        }
+
+        /* Logo Sizing */
+        .banner-logo {
+            max-height: 100px; 
+            width: auto;
+        }
+
+        /* Navigation Links Menu */
+        .banner-nav {
+            display: flex;
+            gap: 35px;
+        }
+
+        .nav-link {
+            color: #ffffff;
+            text-decoration: none;
+            font-size: 1.1rem;
+            font-weight: bold;
+            letter-spacing: 1px;
+            text-transform: uppercase;
+            transition: color 0.2s ease;
+        }
+
+        .nav-link:hover {
+            color: #ff66b2; /* Custom pink glow when hovering headers */
+        }
+
+        /* Main Directory Container Structure */
+        .directory-wrapper {
+            max-width: 1200px;
+            margin: 40px auto;
+            padding: 0 20px;
+            text-align: center;
+        }
+
+        .page-heading {
+            font-size: 2.2rem;
+            font-weight: bold;
+            margin-bottom: 30px;
+            color: #ffffff;
+        }
+
+        /* Alphabet Filter Row Styling */
+        .alphabet-filter-row {
+            display: flex;
+            justify-content: center;
+            flex-wrap: wrap;
+            gap: 6px;
+            margin-bottom: 40px;
+        }
+
+        .letter-btn {
+            background-color: #1a0b24;
+            color: #a370cc;
+            border: 1px solid #3d1b54;
+            padding: 8px 14px;
+            font-size: 0.95rem;
+            font-weight: bold;
+            text-decoration: none;
+            border-radius: 4px;
+            transition: all 0.2s ease;
+        }
+
+        .letter-btn:hover {
+            background-color: #ff66b2; /* Pink hover effect to match theme */
+            color: #ffffff;
+            border-color: #ff66b2;
+        }
+
+        /* Sub-navigation sorting tab styling */
+        .sorting-tabs {
+            display: flex;
+            justify-content: center;
+            gap: 30px;
+            margin-bottom: 30px;
+            border-bottom: 1px solid #2d133c;
+            padding-bottom: 15px;
+        }
+
+        .tab-item {
+            font-size: 1.3rem;
+            font-weight: bold;
+            text-decoration: none;
+            color: #ffffff;
+            letter-spacing: 1px;
+        }
+
+        .tab-item.active {
+            color: #ff66b2; /* Matching pink accent for the active tab */
+            border-bottom: 3px solid #ff66b2;
+            padding-bottom: 12px;
+        }
+
+        /* Responsive 4-Column Grid Structure */
+        .genre-grid {
+            display: grid;
+            grid-template-columns: repeat(4, 1fr);
+            gap: 15px;
+            text-align: left;
+        }
+
+        /* Individual Genre Block Formatting */
+        .genre-card {
+            background-color: #13061c;
+            border: 1px solid #230d33;
+            border-radius: 4px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 12px 15px;
+            text-decoration: none;
+            transition: background-color 0.2s ease, border-color 0.2s ease;
+        }
+
+        .genre-card:hover {
+            background-color: #210b30;
+            border-color: #ff66b2;
+        }
+
+        .genre-name {
+            color: #ff66b2; /* Bright custom pink tone matching your reference image */
+            font-size: 1rem;
+            font-weight: 500;
+        }
+
+        .genre-card:hover .genre-name {
+            color: #ff99cc;
+        }
+
+        .genre-count {
+            background-color: #251233;
+            color: #bfa3cc;
+            font-size: 0.8rem;
+            font-weight: bold;
+            padding: 4px 8px;
+            border-radius: 4px;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="banner-container">
+        <img src="Celescanlogo.png" alt="Celescan Logo" class="banner-logo">
+        <nav class="banner-nav">
+            <a href="index.html" class="nav-link">Home</a>
+            <a href="genres.html" class="nav-link">Genres</a>
+            <a href="#" class="nav-link">Browse</a>
+            <a href="#" class="nav-link">Bookmarks</a>
+        </nav>
+    </div>
+
+    <div class="directory-wrapper">
+        <h1 class="page-heading">Manga Genres</h1>
+
+        <div class="alphabet-filter-row">
+            <a href="#" class="letter-btn">#</a>
+            <a href="#" class="letter-btn">A</a>
+            <a href="#" class="letter-btn">B</a>
+            <a href="#" class="letter-btn">C</a>
+            <a href="#" class="letter-btn">D</a>
+            <a href="#" class="letter-btn">E</a>
+            <a href="#" class="letter-btn">F</a>
+            <a href="#" class="letter-btn">G</a>
+            <a href="#" class="letter-btn">H</a>
+            <a href="#" class="letter-btn">I</a>
+            <a href="#" class="letter-btn">J</a>
+            <a href="#" class="letter-btn">K</a>
+            <a href="#" class="letter-btn">L</a>
+            <a href="#" class="letter-btn">M</a>
+            <a href="#" class="letter-btn">N</a>
+            <a href="#" class="letter-btn">O</a>
+            <a href="#" class="letter-btn">P</a>
+            <a href="#" class="letter-btn">Q</a>
+            <a href="#" class="letter-btn">R</a>
+            <a href="#" class="letter-btn">S</a>
+            <a href="#" class="letter-btn">T</a>
+            <a href="#" class="letter-btn">U</a>
+            <a href="#" class="letter-btn">V</a>
+            <a href="#" class="letter-btn">W</a>
+            <a href="#" class="letter-btn">X</a>
+            <a href="#" class="letter-btn">Y</a>
+            <a href="#" class="letter-btn">Z</a>
+        </div>
+
+        <div class="sorting-tabs">
+            <a href="#" class="tab-item active">A - Z</a>
+            <a href="#" class="tab-item">POPULAR</a>
+        </div>
+
+        <div class="genre-grid">
+            <a href="action.html" class="genre-card">
+                <span class="genre-name">Action</span>
+                <span class="genre-count">1,753</span>
+            </a>
+            <a href="romance.html" class="genre-card">
+                <span class="genre-name">Romance</span>
+                <span class="genre-count">2,104</span>
+            </a>
+            <a href="#" class="genre-card">
+                <span class="genre-name">Adventure</span>
+                <span class="genre-count">1,311</span>
+            </a>
+            <a href="#" class="genre-card">
+                <span class="genre-name">Adaptation</span>
+                <span class="genre-count">290</span>
+            </a>
+            <a href="#" class="genre-card">
+                <span class="genre-name">Comedy</span>
+                <span class="genre-count">805</span>
+            </a>
+            <a href="#" class="genre-card">
+                <span class="genre-name">Drama</span>
+                <span class="genre-count">3,217</span>
+            </a>
+            <a href="#" class="genre-card">
+                <span class="genre-name">Fantasy</span>
+                <span class="genre-count">4,084</span>
+            </a>
+            <a href="#" class="genre-card">
+                <span class="genre-name">Shoujo</span>
+                <span class="genre-count">512</span>
+            </a>
+        </div>
+    </div>
+
+</body>
+</html>
